@@ -1,0 +1,235 @@
+@font-face {
+	font-family: 'AmaticSCRegular';
+	src: url('../font/AmaticSC-Regular-webfont.eot');
+	src: url('../font/AmaticSC-Regular-webfont.eot?#iefix') format('embedded-opentype'),
+		 url('../font/AmaticSC-Regular-webfont.woff') format('woff'),
+		 url('../font/AmaticSC-Regular-webfont.ttf') format('truetype'),
+		 url('../font/AmaticSC-Regular-webfont.svg#AmaticSCRegular') format('svg');
+	font-weight: normal;
+	font-style: normal;
+
+}
+
+@font-face {
+	font-family: 'AmaticBold';
+	src: url('../font/Amatic-Bold-webfont.eot');
+	src: url('../font/Amatic-Bold-webfont.eot?#iefix') format('embedded-opentype'),
+		 url('../font/Amatic-Bold-webfont.woff') format('woff'),
+		 url('../font/Amatic-Bold-webfont.ttf') format('truetype'),
+		 url('../font/Amatic-Bold-webfont.svg#AmaticBold') format('svg');
+	font-weight: normal;
+	font-style: normal;
+
+}
+
+
+
+
+body {
+	background-image: url('../img/ricepaper2.png');
+	padding-bottom: 50px;
+}
+
+.letter {background: none;}
+
+h1, h2, h3 {
+	font-family: "AmaticBold", sans-serif;
+}
+
+h1 {
+	text-align: center;
+	font-size: 80px;
+	padding-top: 50px;
+	padding-bottom: 50px;
+}
+
+.container {
+	width: auto;
+	max-width: 800px;
+	padding-left: 20px;
+	padding-right: 20px;
+}
+
+body {
+	overflow-wrap: break-word;
+	word-wrap: break-word;
+}
+
+h2 {
+	margin-top: 20px;
+	font-weight: normal;
+}
+
+h3 {
+	margin-bottom: 0px;
+	font-weight: normal;
+}
+
+.photo {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+	max-width: 100%;
+	height: auto;
+	margin-bottom: 15px;
+	border: 10px solid white;
+	border-radius: 5px;
+	-moz-border-radius: 5px;
+	-webkit-border-radius: 5px;
+	
+	box-shadow: 0px 1px 2px rgba(0,0,0,0.4);
+	-moz-box-shadow: 0px 1px 2px rgba(0,0,0,0.4);
+	-webkit-box-shadow: 0px 1px 2px rgba(0,0,0,0.4);
+}
+.photo.pull-left {margin-right: 20px;}
+.photo.pull-right {margin-left: 20px;}
+
+hr {
+	border: none;
+	width: 70%;
+	margin: 30px auto;
+	border-bottom: 1px #AEADAB dotted;
+	
+}
+
+.fancybox {
+	cursor: -webkit-zoom-in;
+	cursor: -moz-zoom-in; 
+	cursor: zoom-in;
+}
+
+.fancybox.iframe {
+	cursor: pointer;
+}
+
+.lead {
+	max-width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 50px;
+}
+
+.row.photorow {
+	margin-left: 0;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	display: -webkit-box;
+	display: -webkit-flex;
+	display: flex;
+	-webkit-justify-content: space-between;
+	justify-content: space-between;
+}
+.row.photorow:before,
+.row.photorow:after {
+	display: none;
+}
+.row.photorow > a {
+	float: none;
+	width: 48%;
+}
+.row.photorow .photo {
+	width: 100%;
+	margin-bottom: 0;
+}
+
+.coin {
+	padding-right: 20px;
+	margin-top: -18px;
+}
+
+.letter {
+	padding: 20px;
+}
+
+/* Tablets and phones */
+@media (max-width: 767px) {
+	h1 {
+		font-size: 56px;
+		line-height: 1.1;
+		padding-top: 30px;
+		padding-bottom: 20px;
+	}
+
+	.lead {
+		margin-bottom: 30px;
+	}
+
+	/* Stack the Bootstrap grid columns */
+	.row {
+		margin-left: 0;
+	}
+	.row [class*="span"] {
+		float: none;
+		width: auto;
+		margin-left: 0;
+		margin-bottom: 15px;
+	}
+
+	/* Floated photos take the full width instead */
+	.photo.pull-left,
+	.photo.pull-right {
+		float: none;
+		margin-left: 0;
+		margin-right: 0;
+	}
+}
+
+/* Phones */
+@media (max-width: 480px) {
+	.container,
+	.letter {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+
+	h1 {
+		font-size: 44px;
+	}
+
+	.lead {
+		font-size: 18px;
+		line-height: 26px;
+	}
+
+	.coin {
+		width: 70px;
+		padding-right: 12px;
+		margin-top: -4px;
+	}
+
+	.row.photorow {
+		display: block;
+		padding-top: 5px;
+		padding-bottom: 5px;
+	}
+	.row.photorow > a {
+		display: block;
+		width: auto;
+	}
+	.row.photorow .photo {
+		margin-bottom: 15px;
+	}
+}
+
+/* Supporter photo with caption next to it (stacks on small screens) */
+.supporter {
+	margin-top: 30px;
+}
+.supporter > a.pull-left {
+	margin-right: 20px;
+}
+.supporter p {
+	padding-top: 10px;
+	font-size: 16px;
+	line-height: 24px;
+}
+@media (max-width: 767px) {
+	.supporter > a.pull-left {
+		float: none;
+		display: block;
+		margin-right: 0;
+	}
+	.supporter p {
+		padding-top: 0;
+	}
+}
